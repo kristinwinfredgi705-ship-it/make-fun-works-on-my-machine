@@ -1,0 +1,1 @@
+The README just says 'works on my machine' because the full version — 'set the clock to 2019, keep my uncommitted .env, and never rename final_v2_REAL.py' — sounded less like documentation and more like a ransom note.
